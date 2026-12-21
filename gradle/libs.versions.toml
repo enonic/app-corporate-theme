@@ -1,5 +1,5 @@
 [versions]
-landingpage = "3.0.0"
+landingpage = "3.1.0"
 menu = "5.1.0"
 thymeleaf = "3.0.1"
 urlredirect = "4.1.0"
