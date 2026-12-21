@@ -1,7 +1,7 @@
 [versions]
 landingpage = "3.0.0"
 menu = "5.1.0"
-thymeleaf = "3.0.1"
+thymeleaf = "3.1.0"
 urlredirect = "4.1.0"
 
 [libraries]
